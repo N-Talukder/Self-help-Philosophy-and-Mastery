@@ -1,0 +1,14 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: intro
+chapters:
+- file: 'Chapters/chapter_1.md'
+  title: 'Compounding Discipline Daily: A Practical Guide (coming soon)'
+- file: 'Chapters/chapter_2.md'
+  title: 'Reflections for Modern Life (coming soon)'
+- file: 'Chapters/chapter_3.md'
+  title: 'Atomic Habits: Building Systems for Success (coming soon)'
+- file: 'Chapters/chapter_4.md'
+  title: 'Mastery: Lessons from Robert Greene (coming soon)'
